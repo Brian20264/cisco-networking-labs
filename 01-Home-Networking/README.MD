@@ -11,7 +11,12 @@ To design and simulate a basic home network using a star topology in Cisco Packe
 ## 3. Status & Observations
 *   **PC to Switch Links:** The links are green, indicating the physical layer and data link layer are active on the switch ports.
 *   **Router to Switch Link:** The link is currently red (down). On Cisco routers, interfaces are disabled by default and require manual configuration.
+## 3. Status & Observations
+*   **PC to Switch Links:** The links are green, indicating the physical layer and data link layer are active on the switch ports.
+*   **Router to Switch Link:** The link is currently red (down). On Cisco routers, interfaces are disabled by default and require manual configuration.
 
+**UPDATE:** 
+The router interface has been successfully configured and activated using the `no shutdown` command. All link lights in the star topology are now solid green!
 ## 4. Required Configuration to Fix the Router Link
 To activate the gateway interface and allow the PCs to communicate outside their local switch network, the following commands must be run on Router1's CLI:
 
